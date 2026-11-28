@@ -10,7 +10,7 @@ $$\mathrm{ = \frac{(MVE - MVB)}{MVB} \quad \Leftrightarrow \quad r = \frac{MVE}{
 
 MVE entspricht dem Marktwert (Ertrag) am Ende des Berichtszeitraums, während MVB (Aufwand) dem Wert Deines Portfolios zu Beginn des gleichen Zeitraums entspricht.
 
-- Der Prozentsatz von r (Rendite) gilt für den gesamten Zeitraum zwischen MVE und MVB (z.B. 3 Jahre, 6 Monate, ...). Es handelt sich *nicht* um einen annullierten Prozentwert.
+- Der Prozentsatz von r (Rendite) gilt für den gesamten Zeitraum zwischen MVE und MVB (z.B. 3 Jahre, 6 Monate, ...). Es handelt sich *nicht* um einen annualisierten Prozentwert.
 - Innerhalb dieses Zeitraums gibt es keine weiteren Transaktionen. Der MVE wird ausschließlich durch den MVB und die Zeit beeinflusst.
 
 Portfolio Performance verwendet zwei verschiedene Methoden, um die Rendite zu berechnen, wenn innerhalb des Berichtszeitraums zusätzliche Transaktionen stattfinden: geldgewichtet oder zeitgewichtet. Zusätzlich wird die Wertentwicklung auf Portfolio-, Wertpapier- oder Handelsebene (Zuflüsse/Abflüsse) unterschieden.
